@@ -23,7 +23,7 @@
     "tldts": "^7.4.10"
   },
   "devDependencies": {
-    "@types/bun": "latest",
+    "@types/bun": "1.4.0",
     "typescript": "^5.7.2"
   }
 }
